@@ -3,16 +3,27 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
+}  
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
 }
 
-body {}
-
 header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
     display: flex;
     justify-content: space-between;
-    padding: 50px;
-    margin-top: -20px;
-
+    align-items: center;
+    z-index: 99;
 }
 
 .logo {
@@ -30,66 +41,41 @@ header {
     margin-left: 40px;
 }
 
+.navigation a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 5px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition: transform .5s;
+}
+
+.navigation a:hover::after {
+    transform-origin: left;
+    transform: scaleX(1);
+}
+
 .navigation .btnlogin-popup {
     width: 130px;
     height: 50px;
     background: transparent;
-    border: 2px solid #7c4ee4;
+    border: 2px solid purple;
     outline: none;
     border-radius: 6px;
     cursor: pointer;
     font-size: 1.1em;
-    color: white;
-    /* font-weight: 500; */
+    color: lightblue;
+    font-weight: 500;
     margin-left: 40px;
-    background-color: #7c4ee4;
+    transition: .5s;
 }
 
-.parent {
-    display: flex;
-    background-color: #7c4ee4;
-    color: white;
-    padding: 70px 90px;
+.navigation .btnlogin-popup:hover {
+    background-color: purple;
+    color: #162938;
 }
-
-.aziz-1 {
-    width: 150px;
-    height: 40px;
-    border: 2px solid #7c4ee4;  
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 1em;
-    color: black    ;
-    font-weight: 300;
-    background-color: white;
-
-}
-
-.parent-2{
-    display: flex;
-    /* height: 500px; */
-    background-color: white;
-    padding-top: 70px;
-    justify-content: flex-end;
-}
-
-.prt{
-    height: 500px;
-    width: 1200px;
-}
-
-.child-21 {
-    display: flex;
-    align-items: flex-end;
-    height: 200px;
-    width: 600px;
-    background-color: white;
-    border: 2px solid #7c4ee4;
-}
-git push -u origin main
-
-/* 
-.main {
-    color: #7c4ee4;
-} */
-
